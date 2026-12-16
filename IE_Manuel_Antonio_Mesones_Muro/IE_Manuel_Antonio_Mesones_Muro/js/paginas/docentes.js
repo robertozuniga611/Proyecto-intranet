@@ -1,0 +1,2 @@
+/* ===== PÁGINA: Docentes ===== */
+function pDoc(){const can=user.Rol!=='Estudiante';return'<div class="card tw"><table><tr><th>Docente</th><th>Área</th><th>Tutor de</th><th>Correo</th><th>Celular</th>'+(can?'<th>Horario</th>':'')+'</tr>'+D.Docentes.map(d=>'<tr><td>'+esc(d.Nombre)+'</td><td>'+esc(d.Area)+'</td><td>'+esc(d['Tutor de']||'—')+'</td><td>'+esc(d.Correo)+'</td><td>'+esc(d.Celular)+'</td>'+(can?'<td><button class="btn sec sm" onclick="go(\'hor\',\'Docente\',\''+enc(d.Nombre)+'\')">Ver horario</button></td>':'')+'</tr>').join('')+'</table></div>'}

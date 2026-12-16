@@ -1,0 +1,13 @@
+/* ===== COLORES: celeste y blanco (cambia aquí y se actualiza toda la página) ===== */
+:root{
+  --cel:#1A78B0;      /* celeste principal: botones, encabezados de tabla */
+  --cel-osc:#12608F;  /* celeste oscuro: menú lateral, textos de realce */
+  --cel-cla:#6EC6F0;  /* celeste claro: degradado del ingreso */
+  --suave:#E3F3FB;    /* celeste muy suave: filas, avisos, insignias */
+  --pap:#F4FAFD;      /* fondo de la página */
+  --bor:#CFE6F3;      /* bordes */
+  --tin:#16303F;      /* texto */
+  --mut:#4F6B7C;      /* texto secundario */
+  --bla:#FFFFFF;      /* blanco */
+  --pel:#B3372B;      /* rojo solo para eliminar y errores */
+}

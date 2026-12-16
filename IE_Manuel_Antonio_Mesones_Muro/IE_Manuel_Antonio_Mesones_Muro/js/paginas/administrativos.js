@@ -1,0 +1,2 @@
+/* ===== PÁGINA: Administrativos ===== */
+function pAdm(){return'<div class="card tw"><table><tr><th>Nombre</th><th>Cargo</th><th>Correo</th><th>Horario</th></tr>'+D.Administrativos.map(d=>'<tr><td>'+esc(d.Nombre)+'</td><td>'+esc(d.Cargo)+'</td><td>'+esc(d.Correo)+'</td><td><button class="btn sec sm" onclick="go(\'hor\',\'Administrativo\',\''+enc(d.Nombre)+'\')">Ver horario</button></td></tr>').join('')+'</table></div>'}

@@ -1,0 +1,19 @@
+/* ===== COMPONENTES: tarjetas, cifras, tablas, avisos ===== */
+.card{background:var(--bla);border:1px solid var(--bor);border-radius:8px;padding:16px;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--bla);border:1px solid var(--bor);border-left:5px solid var(--cel);padding:12px;border-radius:8px}
+.stat b{font-size:26px;display:block;color:var(--cel-osc)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--bla)}
+th,td{border:1px solid var(--bor);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--cel);color:var(--bla);position:sticky;top:0}
+td small{display:block;color:var(--mut)}
+.rec td{background:var(--suave);text-align:center;font-weight:700;color:var(--cel-osc)}
+.hr{font-weight:700;white-space:nowrap;background:var(--suave)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:end}
+.row>*{flex:1;min-width:130px}
+.row .btn,.row .chip{flex:none}
+.toast{position:fixed;right:16px;bottom:16px;background:var(--cel-osc);color:var(--bla);padding:11px 16px;border-radius:8px;max-width:340px;z-index:9}
+.toast.e{background:var(--pel)}
+.ok{color:var(--cel-osc);font-weight:700}
+.warn{color:var(--pel);font-weight:700}

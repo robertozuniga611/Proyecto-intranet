@@ -1,0 +1,15 @@
+/* ===== BASE: texto, formularios y botones ===== */
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 'Segoe UI',system-ui,sans-serif;color:var(--tin);background:var(--pap)}
+button,input,select{font:inherit}
+a{color:var(--cel)}
+:focus-visible{outline:3px solid var(--cel-osc);outline-offset:2px}
+label{display:block;font-weight:600;margin:10px 0 3px}
+input,select{width:100%;padding:9px 10px;border:1px solid #9CC4DB;border-radius:6px;background:var(--bla)}
+.btn{background:var(--cel);color:var(--bla);border:0;border-radius:6px;padding:9px 16px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--cel-osc)}
+.btn.sec{background:var(--bla);color:var(--cel);border:1px solid var(--cel)}
+.btn.sec:hover{background:var(--suave)}
+.btn.red{background:var(--pel)}
+.btn.sm{padding:4px 10px;font-size:13px}
+.err{color:var(--pel);font-weight:600;min-height:20px;margin-top:8px}

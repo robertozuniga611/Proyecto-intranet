@@ -1,0 +1,34 @@
+INTRANET IE. MANUEL ANTONIO MESONES MURO - SECUNDARIA (TURNO MAÑANA)
+
+CÓMO USAR
+1. Descomprime la carpeta y abre index.html con Chrome o Edge (se necesita internet).
+2. Ingresa con: admin / admin123, docente / doc123 o estudiante / est123.
+3. Presiona "Vincular Excel" y elige datos/datos_IE_Mesones_Muro.xlsx.
+4. Edita el Excel (hojas Usuarios, Estudiantes, Docentes, Administrativos, Horarios, TOE), guarda,
+   y la página se actualiza sola en unos segundos. Lo que agregues desde la página (estudiantes,
+   aprobaciones) también se guarda en el Excel. Si el Excel está abierto en Excel y no deja
+   escribir, guarda primero en Excel o usa "Descargar Excel".
+Los nombres y datos son de ejemplo: reemplázalos en el Excel por los reales.
+
+ORGANIZACIÓN DE LA CARPETA
+index.html ............ Página principal (solo enlaza los archivos).
+datos/ ................ Excel con todos los datos (estudiantes, docentes, horarios...).
+img/escudo.png ........ Escudo del colegio.
+css/ .................. Estilos separados:
+   variables.css ...... Colores celeste y blanco (cámbialos aquí).
+   base.css ........... Texto, formularios y botones.
+   login.css .......... Pantalla de ingreso y registro.
+   menu-lateral.css ... Menú lateral y barra superior.
+   componentes.css .... Tarjetas, tablas y avisos.
+   responsive.css ..... Ajustes para celular.
+js/ ................... Código separado por función:
+   config.js .......... Nombre del colegio, horas, días y menú.
+   datos-semilla.js ... Copia del Excel para el primer arranque.
+   estado.js .......... Variables globales.
+   utilidades.js ...... Funciones de ayuda y avisos.
+   excel.js ........... Leer, guardar, vincular y descargar el Excel.
+   sesion.js .......... Ingresar, registrarse y salir.
+   navegacion.js ...... Menú, barra superior y dibujo de la página.
+   main.js ............ Arranque.
+   paginas/ ........... Una sección por archivo: login, inicio, horarios,
+                        estudiantes, docentes, administrativos, toe, usuarios.

@@ -1,0 +1,7 @@
+/* ===== PANTALLAS PEQUEÑAS (celular) ===== */
+@media(max-width:760px){
+  .shell{flex-direction:column}
+  .side{width:100%}
+  .sx{display:none}
+  .page{padding:14px}
+}
